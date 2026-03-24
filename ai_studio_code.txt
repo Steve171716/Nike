@@ -1,0 +1,37 @@
+[
+  {
+    "project_name": "Bezier Flow",
+    "description": "An interactive generative art landing page utilizing SVG Cubic Bezier curves with 18 anchor points per path to create fluid, mathematical wave patterns.",
+    "metadata": {
+      "anchor_points_per_path": 18,
+      "path_count": 4,
+      "color_palette": [
+        "#FF2A54",
+        "#00F2FE",
+        "#FFB800",
+        "#9D4EDD"
+      ],
+      "ui_style": "Glassmorphism",
+      "interaction_type": "Programmatic Animation / User-triggered Regeneration"
+    },
+    "technical_specs": {
+      "language": "HTML5, CSS3, JavaScript (Vanilla)",
+      "graphics_engine": "SVG (Scalable Vector Graphics)",
+      "transition_logic": "CSS cubic-bezier transitions on the 'd' attribute of SVG paths"
+    },
+    "components": {
+      "html_structure": "<div id=\"canvas-container\"><svg id=\"bezier-svg\"></svg></div><div class=\"content\"><h1>Generative Waves</h1><p>Mathematical precision. 18 anchor points per curve.</p><button>Regenerate Flow</button></div>",
+      "css_features": [
+        "Backdrop-filter: blur(10px)",
+        "Linear-gradient text clipping",
+        "Responsive SVG scaling",
+        "Drop-shadow filters for neon glow effects"
+      ],
+      "javascript_functions": {
+        "generatePoints": "Calculates X/Y coordinates based on viewport width and random height variance.",
+        "createBezierString": "Constructs the SVG path 'd' attribute string using 'C' (Cubic Bezier) commands.",
+        "drawCurves": "Updates the DOM elements to trigger CSS transitions between path states."
+      }
+    }
+  }
+]
